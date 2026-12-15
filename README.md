@@ -1,16 +1,57 @@
 # Data Analysis and Jupyter Portfolio
 
-Selected, documented notebooks from my local data-science workbench. This repository keeps projects with a saved, inspectable run and enough context to describe accurately.
+A collection of Jupyter notebooks documenting my learning and practice in Python-based data analysis, visualization, and introductory machine learning.
 
-## Machine Learning Projects
+## Repository contents
 
-- [Electric Vehicle Purchase Baseline](Machine%20Learning%20Projects/EV-Purchase-Baseline/README.md) — logistic-regression baseline for Kaggle Playground Series S6E9.
-- [Titanic Survival Baseline](Machine%20Learning%20Projects/Titanic-Survival-Baseline/README.md) — exploratory plots and logistic-regression baseline on the Titanic training set.
+- **[WorkbenchMLJupyter](WorkbenchMLJupyter/)** — 52 selected notebooks organized into learning-topic and project folders, plus the permitted supporting Hotel Booking dataset.
+- **[WorkbenchMLJupyter README](WorkbenchMLJupyter/README.md)** — notebook guide, completion notes, dataset provenance, exclusions, and dependency information.
+- **[requirements.txt](requirements.txt)** — core Python packages used by the notebooks.
 
-The project READMEs report saved notebook outputs and their limitations. The notebooks were not rerun because competition datasets are not included. Results are identified as saved notebook outputs, not newly verified results.
+## Topics explored
 
-## Data and attribution
+- NumPy arrays and numerical operations
+- pandas Series, DataFrames, filtering, cleaning, grouping, and combining data
+- Data visualization with Matplotlib and Seaborn
+- Exploratory data analysis
+- Classification and regression practice
+- Model experimentation and evaluation
+- Working with tabular datasets in Jupyter
 
-Competition datasets are not included. Download them from the linked Kaggle pages, review the applicable rules, and place the files at the paths described in each project README. No Fandango files or analysis are included; that project is already published separately.
+## Getting started
 
-Course chapters, trainer work, duplicate notebooks, and notebooks that were unexecuted or visibly unfinished were excluded. The local source folders were not modified.
+Create and activate a Python virtual environment, then install the listed dependencies:
+
+```bash
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+Start Jupyter:
+
+```bash
+jupyter lab
+```
+
+Some notebooks require datasets that are not included. Review the workbench README for dataset sources, licensing notes, and the expected file paths before running those notebooks.
+
+## Important notes
+
+This is a learning archive, not a collection of uniformly finished projects. Notebooks have different completion statuses; some contain unfinished cells or saved error outputs, and they have not all been rerun in a clean environment. Saved outputs should not be interpreted as freshly verified results.
+
+Only eligible notebooks and supporting data are included. Datasets with unclear redistribution rights, trainer-only materials, checkpoints, virtual environments, and temporary/generated files are excluded. The Hotel Booking dataset copy has had contact-like columns removed; see the workbench README for its source and attribution.
+
+## Documentation
+
+- [Jupyter](https://jupyter.org/documentation)
+- [NumPy](https://numpy.org/doc/)
+- [pandas](https://pandas.pydata.org/docs/)
+- [Matplotlib](https://matplotlib.org/stable/)
+- [Seaborn](https://seaborn.pydata.org/)
+- [scikit-learn](https://scikit-learn.org/stable/)
