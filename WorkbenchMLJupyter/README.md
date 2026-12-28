@@ -4,8 +4,36 @@ This folder preserves eligible notebooks from the original `WorkbenchMLJupyter` 
 
 The notebooks are coursework, practice, and challenge attempts. They are not presented as original course material or as uniformly finished projects. Completion varies, and the notebooks have not been rerun as part of this preparation.
 
+## Featured Project: Fandango Movie Ratings Analysis
+
+[**01 — Fandango Movie Ratings Analysis**](01-Fandango-Movie-Ratings-Analysis/)
+
+An exploratory data analysis project investigating how Fandango's displayed movie star ratings compare with its underlying ratings and ratings from other review platforms. Inspired by FiveThirtyEight's analysis of online movie ratings, the notebook uses Python to explore historical movie-rating data.
+
+**Main questions explored**
+- How do Fandango's displayed star ratings compare with its underlying ratings?
+- How closely are displayed ratings related to the number of user votes?
+- How do critic and audience ratings differ?
+- How do Fandango ratings compare with Rotten Tomatoes, Metacritic, and IMDb?
+
+**Workflow and techniques**
+- Inspect and summarize movie-rating datasets with Pandas.
+- Compare displayed and underlying ratings, including rating differences.
+- Explore vote counts and rating distributions.
+- Compare critic and audience ratings across platforms.
+- Use Matplotlib and Seaborn visualizations, including scatter plots, distribution plots, KDE plots, heatmaps, and clustermaps.
+
+**A few recorded observations**
+- The Fandango dataset contains 504 movies.
+- The average displayed rating was approximately 3.56, compared with an average underlying rating of approximately 3.38.
+- Displayed and underlying ratings had a correlation of approximately 0.995.
+- After excluding movies with zero votes for a relevant comparison, 435 movies remained.
+
+These are findings from the historical datasets used in the exercise, not statements about current rating-platform behavior. The notebook requires the `all_sites_scores.csv` input file, which is not included in this repository copy because its redistribution terms have not been verified. See the [project README](01-Fandango-Movie-Ratings-Analysis/README.md) for the dataset source, setup note, detailed methodology, and findings.
+
 ## Folder guide
 
+- `01-Fandango-Movie-Ratings-Analysis/` — documented movie-ratings EDA project comparing Fandango's displayed and underlying ratings with other review platforms.
 - `02-Numpy/` — arrays, indexing, operations, and exercises.
 - `03-Pandas/` — Series and DataFrames, filtering, missing values, grouping, combining, text/time methods, file I/O, pivot tables, and project exercises.
 - `04-Matplotlib/` — figures, subplots, styling, plotting exercises, and additional commands.
